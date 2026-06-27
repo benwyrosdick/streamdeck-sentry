@@ -1,0 +1,15 @@
+{
+    "author": "Ben Wyrosdick",
+    "copyright": "Copyright (C) 2026 Ben Wyrosdick",
+    "support": "https://github.com/benwyrosdick/streamdeck-sentry",
+    "comments": {
+        "en_US": "Reads Sentry data via the Sentry REST API using an auth token. Configure the organization and token in any button's settings, or supply them via the SENTRY_AUTH_TOKEN / SENTRY_ORG / SENTRY_URL environment variables or ~/.sentryclirc (the sentry-cli config). Works with sentry.io and self-hosted Sentry."
+    },
+    "credits": {
+        "Developer": ["Ben Wyrosdick"],
+        "Assets": ["Ben Wyrosdick"]
+    },
+    "acknowledgements": {
+        "Trademarks": ["Sentry is a trademark of Functional Software, Inc. This is an unofficial, community plugin and is not affiliated with or endorsed by Sentry."]
+    }
+}

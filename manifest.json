@@ -1,0 +1,19 @@
+{
+    "version": "1.0.0",
+    "thumbnail": "store/Thumbnail.png",
+    "id": "com_benwyrosdick_Sentry",
+    "name": "Sentry Insights",
+    "github": "https://github.com/benwyrosdick/streamdeck-sentry",
+    "descriptions": {
+        "en_US": "Surface Sentry issue insights on your Stream Deck. Shows a live count of issues matching filters (project, environment, status, first/last seen)."
+    },
+    "short-descriptions": {
+        "en_US": "Sentry issue insights on your Stream Deck"
+    },
+    "tags": ["Sentry", "Monitoring", "Errors", "Development"],
+    "minimum-app-version": "1.5.0-beta.14",
+    "app-version": "1.5.0-beta.14",
+
+    "description": "Surface Sentry issue insights on your Stream Deck. Shows a live count of issues matching filters (project, environment, status, first/last seen).",
+    "short-description": "Sentry issue insights on your Stream Deck"
+}

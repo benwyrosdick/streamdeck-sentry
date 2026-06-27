@@ -1,0 +1,42 @@
+{
+    "plugin.name": "Sentry Insights",
+
+    "config.url.label": "Sentry URL (blank = https://sentry.io)",
+    "config.org.label": "Organization slug",
+    "config.token.label": "Auth token (blank = SENTRY_AUTH_TOKEN / ~/.sentryclirc)",
+
+    "actions.issue-count.name": "Issue Count",
+
+    "actions.issue-count.name-row.label": "Button label",
+    "actions.issue-count.project.label": "Project slug (blank = all projects)",
+    "actions.issue-count.environment.label": "Environment (comma-separated, optional)",
+
+    "actions.issue-count.status.label": "Status",
+    "actions.issue-count.status.unresolved": "Unresolved",
+    "actions.issue-count.status.resolved": "Resolved",
+    "actions.issue-count.status.archived": "Archived / Ignored",
+    "actions.issue-count.status.all": "All",
+
+    "actions.issue-count.first-seen.label": "First seen",
+    "actions.issue-count.last-seen.label": "Last seen",
+    "actions.issue-count.seen.any": "Any time",
+    "actions.issue-count.seen.w1h": "Within last hour",
+    "actions.issue-count.seen.w24h": "Within last 24h",
+    "actions.issue-count.seen.w7d": "Within last 7 days",
+    "actions.issue-count.seen.w14d": "Within last 14 days",
+    "actions.issue-count.seen.w30d": "Within last 30 days",
+    "actions.issue-count.seen.o24h": "Older than 24h",
+    "actions.issue-count.seen.o7d": "Older than 7 days",
+    "actions.issue-count.seen.o30d": "Older than 30 days",
+
+    "actions.issue-count.range.label": "Time range",
+    "actions.issue-count.range.default": "Default (90d)",
+    "actions.issue-count.range.h1": "Last hour",
+    "actions.issue-count.range.h24": "Last 24h",
+    "actions.issue-count.range.d7": "Last 7 days",
+    "actions.issue-count.range.d14": "Last 14 days",
+    "actions.issue-count.range.d30": "Last 30 days",
+    "actions.issue-count.range.d90": "Last 90 days",
+
+    "actions.issue-count.extra.label": "Advanced query (raw Sentry search)"
+}
