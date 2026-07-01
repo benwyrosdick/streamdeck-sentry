@@ -1,5 +1,7 @@
 # Sentry Insights plugin for StreamController
 
+![Sentry Insights](store/Thumbnail.png)
+
 Surface [Sentry](https://sentry.io) issue insights on your Stream Deck, powered
 by the Sentry REST API.
 
