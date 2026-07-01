@@ -3,6 +3,24 @@
 Surface [Sentry](https://sentry.io) issue insights on your Stream Deck, powered
 by the Sentry REST API.
 
+## Installation
+
+**From the StreamController store** (once accepted): open StreamController →
+**Store** → search for **Sentry Insights** → **Install**.
+
+**Manual / development install:** clone this repo and symlink it into
+StreamController's plugin directory, naming the link after the plugin id
+(`com_benwyrosdick_Sentry`):
+
+```bash
+git clone https://github.com/benwyrosdick/streamdeck-sentry
+ln -s "$(pwd)/streamdeck-sentry" \
+  ~/.var/app/com.core447.StreamController/data/plugins/com_benwyrosdick_Sentry
+```
+
+Then (re)start StreamController. See [Setup](#setup) to add your Sentry
+credentials.
+
 ## Actions
 
 | Action | What it does |

@@ -4,6 +4,8 @@
         "original-url": "https://github.com/benwyrosdick/streamdeck-sentry",
         "license": "MIT",
         "license-url": "https://github.com/benwyrosdick/streamdeck-sentry/blob/main/LICENSE",
+        "licence": "MIT",
+        "licence-url": "https://github.com/benwyrosdick/streamdeck-sentry/blob/main/LICENSE",
         "description": "Unofficial community plugin surfacing Sentry issue insights via the Sentry REST API. Not affiliated with or endorsed by Sentry."
     },
     "assets/issue.png": {
@@ -11,6 +13,8 @@
         "original-url": "https://github.com/benwyrosdick/streamdeck-sentry",
         "license": "MIT",
         "license-url": "https://github.com/benwyrosdick/streamdeck-sentry/blob/main/LICENSE",
+        "licence": "MIT",
+        "licence-url": "https://github.com/benwyrosdick/streamdeck-sentry/blob/main/LICENSE",
         "description": "Depicts the Sentry logo mark, used nominatively to indicate compatibility. 'Sentry' and the Sentry logo are trademarks of Functional Software, Inc. This is an unofficial community plugin, not affiliated with or endorsed by Sentry."
     }
 }

@@ -1,0 +1,33 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Validate metadata JSON
+        run: |
+          python -c "import json; [json.load(open(f)) for f in ['manifest.json','about.json','attribution.json','locales/en_US.json']]; print('JSON OK')"
+
+      - name: Byte-compile modules (syntax check, no GTK import)
+        run: python -m compileall -q main.py backend actions
+
+      - name: Install dev dependencies
+        run: pip install -r requirements-dev.txt
+
+      - name: Run tests
+        run: pytest -q
